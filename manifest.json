@@ -17,7 +17,7 @@
   },
   "icon": "assets/icon.webp",
   "cookieDomains": [".x.com"],
-  "version": "https://github.com/TanMusong/vault-flow-provider-x-bookmarks/releases/latest/download/version.json",
+  "version": "https://github.com/vault-flow/provider-x-bookmarks/releases/latest/download/version.json",
   "config": [
     {
       "key": "taskName",
